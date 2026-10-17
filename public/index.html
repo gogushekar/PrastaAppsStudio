@@ -168,6 +168,28 @@
       font-size: 16px;
     }
 
+    /* ── WEBSITES ── */
+    .websites {
+      max-width: 1200px; margin: 0 auto;
+      padding: 80px 60px;
+    }
+    .websites-row {
+      display: flex; gap: 14px; flex-wrap: wrap; margin-top: 40px;
+    }
+    .site-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--white); text-decoration: none;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(26,175,223,.2);
+      border-radius: 100px; padding: 12px 20px;
+      font-size: 14px; font-weight: 600; letter-spacing: .02em;
+      transition: border-color .2s, background .2s, color .2s;
+    }
+    .site-link:hover {
+      border-color: var(--blue); background: rgba(26,175,223,.1); color: var(--blue);
+    }
+    .site-link span { color: var(--muted); font-weight: 400; font-size: 12px; }
+
     /* ── FOOTER ── */
     footer {
       max-width: 1200px; margin: 0 auto;
@@ -193,7 +215,7 @@
     @media (max-width: 640px) {
       nav { padding: 20px 24px; }
       .nav-links { display: none; }
-      .hero, .features { padding: 60px 24px; }
+      .hero, .features, .websites { padding: 60px 24px; }
       .apps-strip { padding: 40px 24px; }
       footer { padding: 40px 24px; flex-direction: column; align-items: flex-start; }
     }
@@ -222,8 +244,9 @@
     <div class="nav-links">
       <a href="#features">Features</a>
       <a href="#apps">Our Apps</a>
+      <a href="#websites">Websites</a>
       <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="https://play.google.com/store/apps/developer?id=Prasta+Apps+Studio" target="_blank">Google Play</a>
+      <a href="https://play.google.com/store/apps/developer?id=Prasta+Apps+Studio" target="_blank" rel="noopener">Google Play</a>
     </div>
   </nav>
 
@@ -285,12 +308,30 @@
     </div>
   </section>
 
+  <div class="divider"></div>
+
+  <!-- WEBSITES -->
+  <section class="websites" id="websites">
+    <div class="section-label">OUR WEBSITES</div>
+    <h2>TOOLS ON<br/>THE WEB.</h2>
+    <p style="color:var(--muted); max-width:520px; margin-top:16px; font-size:16px; line-height:1.7;">Useful web tools we build and run — open any site in a new tab.</p>
+    <div class="websites-row">
+      <a class="site-link" href="https://smartgradecalculator.com" target="_blank" rel="noopener">Smart Grade Calculator <span>↗</span></a>
+      <a class="site-link" href="https://easynotepad.com" target="_blank" rel="noopener">Easy Notepad <span>↗</span></a>
+      <a class="site-link" href="https://thumbnailcatcher.com" target="_blank" rel="noopener">Thumbnail Catcher <span>↗</span></a>
+      <a class="site-link" href="https://calculatorquest.com.au" target="_blank" rel="noopener">Calculator Quest <span>↗</span></a>
+      <a class="site-link" href="https://ytoolhub.com" target="_blank" rel="noopener">Y Tool Hub <span>↗</span></a>
+      <a class="site-link" href="https://faviconstudio.com" target="_blank" rel="noopener">Favicon Studio <span>↗</span></a>
+      <a class="site-link" href="https://gramfetch.com" target="_blank" rel="noopener">Gram Fetch <span>↗</span></a>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer>
     <div class="footer-left">
       <strong>Prasta Apps Studio</strong><br/>
       Smart Apps. Simple Solutions. Better Everyday.<br/>
-      <span style="font-size:12px;">© 2025 Prasta Apps Studio. All rights reserved. &nbsp;·&nbsp; <a href="privacy-policy.html" style="color:var(--blue);text-decoration:none;">Privacy Policy</a></span>
+      <span style="font-size:12px;">© 2026 Prasta Apps Studio. All rights reserved. &nbsp;·&nbsp; <a href="privacy-policy.html" style="color:var(--blue);text-decoration:none;">Privacy Policy</a></span>
     </div>
     <div class="footer-badge">GOOGLE PLAY DEVELOPER</div>
   </footer>
