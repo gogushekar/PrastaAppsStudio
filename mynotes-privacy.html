@@ -238,7 +238,7 @@
     <div class="page-tag">MyNotes · QuickSimple</div>
     <h1>PRIVACY<br/><span class="accent">POLICY.</span></h1>
     <p class="meta">
-      <span><strong>Last updated:</strong> May 24, 2026</span>
+      <span><strong>Last updated:</strong> December 14, 2026</span>
       <span><strong>Package (release):</strong> <code>com.mynotes.quicksimple</code></span>
       <span><strong>Package (debug):</strong> <code>com.mynotes.quicksimple.debug</code></span>
     </p>
@@ -255,7 +255,7 @@
         <div class="contact-icon">✉️</div>
         <div class="contact-text">
           <h3>Contact for privacy requests</h3>
-          <p><strong style="color:var(--white)">Prasta Apps Studio</strong> — reach us via the <a class="inline" href="https://play.google.com/store/apps/developer?id=Prasta+Apps+Studio" target="_blank" rel="noopener">Google Play developer page</a> or the support option on the MyNotes listing on Google Play.</p>
+          <p><strong style="color:var(--white)">Prasta Apps Studio</strong> — email <a class="inline" href="mailto:gogushekar5@gmail.com?subject=MyNotes%20privacy">gogushekar5@gmail.com</a> (subject “MyNotes privacy”), or use the support option on the MyNotes listing on Google Play.</p>
         </div>
       </div>
     </div>
@@ -266,9 +266,11 @@
         <ul>
           <li><strong>Notes and notebooks are stored primarily on your device.</strong></li>
           <li>If you <strong>choose to sign in with Google</strong>, the App may sync notebooks and notes to <strong>Google Firebase (Firestore)</strong> for <strong>optional backup and restore</strong>, tied to your Google account via <strong>Firebase Authentication</strong>.</li>
-          <li><strong>Advertising (free tier):</strong> the App uses <strong>Google AdMob</strong>, including <strong>native-style placements</strong> while you browse notes.</li>
-          <li><strong>Optional rewarded ads:</strong> you can start a <strong>rewarded interstitial</strong> (full-screen) only from <strong>Menu (☰) → Ads &amp; support → Watch ad</strong> after an on-screen disclosure with <strong>Continue</strong> / <strong>Skip</strong>. Watching is <strong>not required</strong> for note-taking.</li>
-          <li><strong>Optional one-time purchase (ad-free):</strong> the App offers <strong>Remove ads</strong> through <strong>Google Play Billing</strong> (<code>com.android.vending.BILLING</code>). The in-product ID is <code>remove_ads</code> (a <strong>non-consumable</strong>, one-time item; approximate list price often around <strong>US $4.99</strong>—<strong>Google Play shows the exact price for your currency/region</strong>). When Play confirms entitlement, <strong>native ads and rewarded support ads are disabled</strong> until entitlement changes (e.g. refund/revocation by Play <strong>or</strong> clearing app storage—see §1.4).</li>
+          <li><strong>Advertising (free tier):</strong> the App uses <strong>Google AdMob</strong> for <strong>optional rewarded ads only</strong>. There are <strong>no ads in your notes list or editor</strong>. You start a rewarded ad yourself from <strong>Menu (☰) → Premium papers → Watch ad</strong> (or when picking a ★ paper style) after an on-screen explanation with <strong>Continue</strong> / <strong>Skip</strong>. Watching unlocks premium paper styles for 24 hours and is <strong>never required</strong> for note-taking.</li>
+          <li><strong>App lock (optional):</strong> you can lock the App with your fingerprint, face or phone screen lock. Authentication is performed by <strong>Android</strong>; the App never receives or stores your biometric data or PIN.</li>
+          <li><strong>Home-screen widget (optional):</strong> if you add the MyNotes widget, titles and short previews of your recent notes are shown on your home screen. They are read from your device only.</li>
+          <li><strong>Account deletion:</strong> delete your cloud backup and account in-app (Menu → Cloud backup → Delete account &amp; cloud data) or via our <a class="inline" href="/mynotes-delete-account">account deletion page</a>.</li>
+          <li><strong>Optional one-time purchase (ad-free):</strong> the App offers <strong>Remove ads</strong> through <strong>Google Play Billing</strong> (<code>com.android.vending.BILLING</code>). The in-product ID is <code>remove_ads</code> (a <strong>non-consumable</strong>, one-time item; approximate list price often around <strong>US $4.99</strong>—<strong>Google Play shows the exact price for your currency/region</strong>). When Play confirms entitlement, <strong>rewarded ads are disabled and premium paper styles are unlocked permanently</strong> until entitlement changes (e.g. refund/revocation by Play <strong>or</strong> clearing app storage—see §1.4).</li>
           <li><strong>Payments</strong> for that purchase are <strong>processed by Google</strong>; we <strong>do not</strong> receive your full card or bank credentials.</li>
           <li><strong>Firebase Analytics</strong> may be active per our SDK configuration—see the <a class="inline" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Policy</a> for categories of data Firebase products may collect.</li>
         </ul>
@@ -328,7 +330,7 @@
       <h3>1.4 In-app purchases — Remove ads (<code>remove_ads</code>)</h3>
       <p>The App integrates <strong style="color:var(--white)">Google Play Billing Library</strong>:</p>
       <ul>
-        <li><strong>What you buy:</strong> a <strong>single, one-time (non-renewing, non-consumable)</strong> SKU with product ID <code>remove_ads</code> to unlock <strong>ad-free</strong> mode: <strong>native AdMob placements and the voluntary rewarded “Watch ad” flow do not appear</strong> once Play confirms the purchase (<strong>subject to revocation/refund handled by Play</strong>).</li>
+        <li><strong>What you buy:</strong> a <strong>single, one-time (non-renewing, non-consumable)</strong> SKU with product ID <code>remove_ads</code> to unlock <strong>ad-free</strong> mode: <strong>the voluntary rewarded “Watch ad” flow no longer appears and premium paper styles stay unlocked</strong> once Play confirms the purchase (<strong>subject to revocation/refund handled by Play</strong>).</li>
         <li><strong>What we don’t promise here:</strong> wording on your <strong>actual Play Console product title/description</strong> controls marketing; this Policy summarizes technical behaviour. Subscriptions <strong>other than</strong> <code>remove_ads</code> are <strong>not</strong> offered in the current app version as described here.</li>
         <li><strong>Payment details:</strong> handled <strong>by Google</strong> under <strong>Google Play / Google Payments</strong> terms; we receive <strong>confirmation of entitlement</strong> from the Billing API, <strong>not</strong> your full payment card number.</li>
         <li><strong>Local cache:</strong> whether you are treated as <strong>ad-free</strong> is mirrored in <strong>private app preferences</strong> (<code>SharedPreferences</code>) <strong>on your device</strong> for responsiveness; that flag is updated when Billing reports changes (for example restore on launch/resume via <strong>Restore purchases</strong>). <strong>Clearing app data</strong> may reset the local cache; <strong>opening the App while online</strong> reconnects Billing so Play can reload ownership for the signed-in Play account.</li>
@@ -374,7 +376,7 @@
           </tr>
           <tr>
             <td><strong>Google Mobile Ads (AdMob)</strong></td>
-            <td>Native ads when not ad-free; optional rewarded ads when started by you</td>
+            <td>Optional rewarded ads, only when started by you and not ad-free; consent messaging (UMP) where required</td>
             <td><a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> · <a class="inline" href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob policies</a></td>
           </tr>
           <tr>
@@ -422,12 +424,12 @@
       <ul>
         <li>Use the App <strong style="color:var(--white)">without</strong> Google Sign-In (local note-keeping; <strong style="color:var(--white)">ads</strong> may still show unless <code>remove_ads</code> is active for your Play account on this install).</li>
         <li><strong style="color:var(--white)">Sign out</strong> of cloud backup in the App.</li>
-        <li><strong style="color:var(--white)">Buy <code>remove_ads</code> once</strong> (when listed in your region) to disable <strong style="color:var(--white)">native</strong> and <strong style="color:var(--white)">voluntary rewarded</strong> ads as implemented, or <strong style="color:var(--white)">decline</strong> and keep the free ad-supported experience.</li>
-        <li>Tap <strong style="color:var(--white)">Restore purchases</strong> in <strong style="color:var(--white)">Menu (☰) → Ads &amp; support</strong> (or equivalent) to re-sync <code>remove_ads</code> with Google Play after reinstall or device change <strong style="color:var(--white)">for the same Play account</strong>.</li>
+        <li><strong style="color:var(--white)">Buy <code>remove_ads</code> once</strong> (when listed in your region) to disable the <strong style="color:var(--white)">voluntary rewarded</strong> ads and keep premium papers as implemented, or <strong style="color:var(--white)">decline</strong> and keep the free ad-supported experience.</li>
+        <li>Tap <strong style="color:var(--white)">Restore purchases</strong> in <strong style="color:var(--white)">Menu (☰) → Remove ads</strong> section to re-sync <code>remove_ads</code> with Google Play after reinstall or device change <strong style="color:var(--white)">for the same Play account</strong>.</li>
         <li>Adjust <strong style="color:var(--white)">Google ad personalisation</strong>, reset advertising ID where available, or use platform settings that limit ad tracking—see Google Help for your Android version / account.</li>
         <li><strong style="color:var(--white)">Skip rewarded ads</strong>: use <strong style="color:var(--white)">Skip</strong> on the disclosure before an ad plays, or do not tap <strong style="color:var(--white)">Watch ad</strong>.</li>
         <li>Manage <strong style="color:var(--white)">Play orders and refunds</strong> in <a class="inline" href="https://play.google.com/store/account" target="_blank" rel="noopener">Google Play</a>.</li>
-        <li>Request <strong style="color:var(--white)">Firebase / Google account</strong> export or deletion via <a class="inline" href="https://myaccount.google.com/" target="_blank" rel="noopener">Google Account tools</a>, or contact us via the Play listing.</li>
+        <li>Request <strong style="color:var(--white)">Firebase / Google account</strong> export or deletion via <a class="inline" href="https://myaccount.google.com/" target="_blank" rel="noopener">Google Account tools</a>, or email us. To delete your MyNotes cloud backup and account, see the <a class="inline" href="/mynotes-delete-account">account deletion page</a>.</li>
       </ul>
     </div>
 
@@ -449,8 +451,20 @@
             <td>Reminders / notifications (Android 13+ where runtime permission applies)</td>
           </tr>
           <tr>
-            <td><code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code></td>
-            <td>Exact-time reminders where the OS allows</td>
+            <td><code>SCHEDULE_EXACT_ALARM</code></td>
+            <td>On-time reminders where you allow it (otherwise reminders may arrive a few minutes late)</td>
+          </tr>
+          <tr>
+            <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Re-schedule your reminders after the phone restarts</td>
+          </tr>
+          <tr>
+            <td><code>USE_BIOMETRIC</code></td>
+            <td>Optional App lock using Android’s fingerprint / face / screen-lock prompt</td>
+          </tr>
+          <tr>
+            <td><code>com.google.android.gms.permission.AD_ID</code></td>
+            <td>Advertising ID for AdMob rewarded ads, subject to your consent and device settings</td>
           </tr>
           <tr>
             <td><code>VIBRATE</code></td>
@@ -467,7 +481,7 @@
 
     <div class="section">
       <h2><span class="num">12</span> Disclaimer — not legal advice</h2>
-      <p class="fine-print">This document reflects <strong style="color:var(--white)">implemented</strong> MyNotes behaviour as of the <strong style="color:var(--white)">Last updated</strong> date: <strong style="color:var(--white)">local notes</strong>, <strong style="color:var(--white)">optional Firebase backup</strong>, <strong style="color:var(--white)">AdMob</strong> (native + optional rewarded), <strong style="color:var(--white)">one-time <code>remove_ads</code></strong> via <strong style="color:var(--white)">Play Billing</strong>, and <strong style="color:var(--white)">local entitlement caching</strong>. <strong style="color:var(--white)">It is not legal advice.</strong> Qualified counsel should review disclosures for GDPR, CPRA, LGPD, children’s privacy, COPPA jurisdictions, institutional use, <strong style="color:var(--white)">Google Play Data safety</strong> accuracy, and any region you target.</p>
+      <p class="fine-print">This document reflects <strong style="color:var(--white)">implemented</strong> MyNotes behaviour as of the <strong style="color:var(--white)">Last updated</strong> date: <strong style="color:var(--white)">local notes</strong>, <strong style="color:var(--white)">optional Firebase backup</strong>, <strong style="color:var(--white)">AdMob</strong> (optional rewarded only), <strong style="color:var(--white)">one-time <code>remove_ads</code></strong> via <strong style="color:var(--white)">Play Billing</strong>, and <strong style="color:var(--white)">local entitlement caching</strong>. <strong style="color:var(--white)">It is not legal advice.</strong> Qualified counsel should review disclosures for GDPR, CPRA, LGPD, children’s privacy, COPPA jurisdictions, institutional use, <strong style="color:var(--white)">Google Play Data safety</strong> accuracy, and any region you target.</p>
       <p style="margin-top:16px;">This Policy is hosted at a stable HTTPS URL. Link it from your <strong style="color:var(--white)">Google Play store listing</strong> and keep it aligned with your <strong style="color:var(--white)">Data safety</strong> form.</p>
     </div>
 
