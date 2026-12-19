@@ -1,6 +1,5 @@
 {
   "version": 2,
-  "public": true,
   "redirects": [
     {
       "source": "/tictac-clash-privacy",
@@ -20,6 +19,16 @@
     {
       "source": "/mynotes-delete-account",
       "destination": "/mynotes-delete-account.html",
+      "permanent": false
+    },
+    {
+      "source": "/weekly-expense-tracker-privacy",
+      "destination": "/weekly-expense-tracker-privacy.html",
+      "permanent": false
+    },
+    {
+      "source": "/scanvault-pdf-privacy",
+      "destination": "/scanvault-pdf-privacy.html",
       "permanent": false
     }
   ],
