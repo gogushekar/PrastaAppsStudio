@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — ScanVault PDF: Scanner &amp; OCR | Prasta Apps Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #080D1E;
+      --blue:   #1AAFDF;
+      --orange: #F5A623;
+      --white:  #F0F4FF;
+      --muted:  #8AA0C0;
+    }
+
+    body {
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Instrument Sans', sans-serif;
+      overflow-x: hidden;
+      line-height: 1.8;
+    }
+
+    #bg {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(ellipse 50% 40% at 10% 20%, rgba(26,175,223,.08) 0%, transparent 70%),
+        radial-gradient(ellipse 30% 30% at 90% 80%, rgba(245,166,35,.05) 0%, transparent 70%),
+        var(--navy);
+    }
+
+    main { position: relative; z-index: 1; }
+
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 28px 60px;
+      border-bottom: 1px solid rgba(26,175,223,.12);
+      backdrop-filter: blur(10px);
+      background: rgba(8,13,30,.85);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .logo-wrap { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+    .logo-svg { width: 44px; height: 44px; }
+    .logo-text { font-family: 'Big Shoulders Display', sans-serif; font-size: 22px; letter-spacing: .04em; color: var(--white); }
+    .logo-text span { color: var(--blue); font-size: 13px; display: block; letter-spacing: .18em; font-family: 'Instrument Sans', sans-serif; font-weight: 400; margin-top: -2px; }
+    .back-link {
+      color: var(--muted); text-decoration: none; font-size: 14px;
+      letter-spacing: .06em; transition: color .2s;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .back-link:hover { color: var(--white); }
+
+    .page-hero {
+      padding: 80px 60px 60px;
+      max-width: 860px; margin: 0 auto;
+      animation: fadeUp .6s ease both;
+    }
+    .page-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(26,175,223,.10); border: 1px solid rgba(26,175,223,.25);
+      color: var(--blue); font-size: 11px; letter-spacing: .14em;
+      padding: 6px 16px; border-radius: 100px; margin-bottom: 28px;
+      width: fit-content; text-transform: uppercase;
+    }
+    h1 {
+      font-family: 'Big Shoulders Display', sans-serif;
+      font-size: clamp(36px, 6vw, 64px);
+      line-height: .95; letter-spacing: -.01em;
+      margin-bottom: 20px;
+    }
+    h1 .accent { color: var(--blue); }
+    .meta {
+      font-size: 14px; color: var(--muted); letter-spacing: .04em;
+      margin-top: 8px;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .meta strong { color: var(--white); font-weight: 600; }
+
+    .divider {
+      height: 1px; max-width: 860px; margin: 0 auto 0;
+      background: linear-gradient(90deg, transparent, rgba(26,175,223,.3), transparent);
+    }
+
+    .content {
+      max-width: 860px; margin: 0 auto;
+      padding: 60px 60px 100px;
+      animation: fadeUp .7s .1s ease both;
+    }
+
+    .section {
+      margin-bottom: 56px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .section:last-child { border-bottom: none; margin-bottom: 0; }
+
+    h2 {
+      font-family: 'Big Shoulders Display', sans-serif;
+      font-size: clamp(22px, 3vw, 30px);
+      letter-spacing: .02em; margin-bottom: 16px;
+      display: flex; align-items: flex-start; gap: 12px; flex-wrap: wrap;
+    }
+    h2 .num {
+      font-size: 13px; color: var(--blue); letter-spacing: .12em;
+      background: rgba(26,175,223,.10); border: 1px solid rgba(26,175,223,.2);
+      padding: 3px 10px; border-radius: 100px;
+      font-family: 'Instrument Sans', sans-serif; font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      font-family: 'Big Shoulders Display', sans-serif;
+      font-size: 20px; letter-spacing: .02em;
+      margin: 24px 0 12px; color: var(--white);
+    }
+
+    p { color: var(--muted); margin-bottom: 16px; font-size: 16px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      color: var(--muted); padding-left: 20px; font-size: 16px;
+      display: flex; flex-direction: column; gap: 10px;
+      margin-top: 12px; margin-bottom: 16px;
+    }
+    ul li::marker { color: var(--blue); }
+
+    .highlight-box {
+      background: rgba(26,175,223,.06);
+      border: 1px solid rgba(26,175,223,.18);
+      border-left: 3px solid var(--blue);
+      border-radius: 10px; padding: 20px 24px;
+      margin: 20px 0;
+    }
+    .highlight-box p, .highlight-box li { color: var(--white); font-size: 15px; }
+    .highlight-box ul { margin-bottom: 0; }
+
+    code {
+      font-family: ui-monospace, 'Cascadia Code', monospace;
+      font-size: 0.9em;
+      background: rgba(255,255,255,.08);
+      padding: 2px 6px; border-radius: 4px;
+      color: var(--white);
+    }
+
+    .data-table {
+      width: 100%; border-collapse: collapse;
+      margin: 16px 0 20px; font-size: 15px;
+    }
+    .data-table th, .data-table td {
+      border: 1px solid rgba(255,255,255,.1);
+      padding: 12px 14px; text-align: left; vertical-align: top;
+    }
+    .data-table th {
+      background: rgba(26,175,223,.08);
+      color: var(--white); font-weight: 600;
+    }
+    .data-table td { color: var(--muted); }
+    .data-table td:first-child { color: var(--white); }
+
+    a.inline { color: var(--blue); text-decoration: none; word-break: break-word; }
+    a.inline:hover { text-decoration: underline; }
+
+    .contact-card {
+      background: rgba(245,166,35,.06);
+      border: 1px solid rgba(245,166,35,.2);
+      border-radius: 16px; padding: 32px;
+      display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .contact-icon { font-size: 36px; }
+    .contact-text h3 {
+      font-family: 'Big Shoulders Display', sans-serif;
+      font-size: 22px; margin-bottom: 6px; margin-top: 0;
+    }
+    .contact-text p { margin: 0; font-size: 15px; }
+
+    .fine-print {
+      font-size: 14px; color: var(--muted);
+      background: rgba(255,255,255,.03);
+      border-radius: 10px; padding: 16px 20px;
+      margin-top: 12px;
+    }
+
+    footer {
+      max-width: 860px; margin: 0 auto;
+      padding: 40px 60px;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 16px;
+      border-top: 1px solid rgba(255,255,255,.06);
+    }
+    .footer-left { font-size: 13px; color: var(--muted); }
+    .footer-left strong { color: var(--white); }
+    .footer-badge {
+      font-size: 11px; letter-spacing: .12em; color: var(--muted);
+      border: 1px solid rgba(255,255,255,.1); padding: 6px 14px; border-radius: 100px;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 640px) {
+      nav { padding: 20px 24px; }
+      .page-hero, .content { padding-left: 24px; padding-right: 24px; }
+      footer { padding: 32px 24px; flex-direction: column; align-items: flex-start; }
+      .data-table { font-size: 14px; }
+      .data-table th, .data-table td { padding: 10px; }
+    }
+  </style>
+</head>
+<body>
+<div id="bg"></div>
+<main>
+
+  <nav>
+    <a class="logo-wrap" href="index.html">
+      <svg class="logo-svg" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="44" height="44" rx="10" fill="#0D1628"/>
+        <rect x="10" y="8" width="8" height="28" rx="2" fill="#1AAFDF"/>
+        <path d="M18 8 Q34 8 34 18 Q34 28 18 28" stroke="#1AAFDF" stroke-width="8" fill="none" stroke-linecap="round"/>
+        <rect x="11" y="14" width="14" height="8" rx="1" fill="#0D1628"/>
+        <line x1="21" y1="27" x2="34" y2="36" stroke="#F5A623" stroke-width="6" stroke-linecap="round"/>
+      </svg>
+      <div class="logo-text">
+        PRASTA
+        <span>APPS STUDIO</span>
+      </div>
+    </a>
+    <a class="back-link" href="index.html">← Back to Home</a>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-tag">ScanVault PDF · Scanner &amp; OCR</div>
+    <h1>PRIVACY<br/><span class="accent">POLICY.</span></h1>
+    <p class="meta">
+      <span><strong>App:</strong> ScanVault PDF: Scanner &amp; OCR</span>
+      <span><strong>Developer:</strong> Prasta Apps Studio</span>
+      <span><strong>Package:</strong> <code>com.prastaappsstudio.pdfscanner</code></span>
+      <span><strong>Effective date:</strong> December 19, 2026</span>
+      <span><strong>Last updated:</strong> December 19, 2026</span>
+      <span><strong>Contact:</strong> <a class="inline" href="mailto:gogushekar5@gmail.com">gogushekar5@gmail.com</a></span>
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="content">
+
+    <div class="section">
+      <p>This Privacy Policy describes how <strong style="color:var(--white)">ScanVault PDF: Scanner &amp; OCR</strong> (“<strong style="color:var(--white)">ScanVault PDF</strong>”, the <strong style="color:var(--white)">App</strong>) handles information when you use it on Android.</p>
+      <p>Throughout this Policy, “<strong style="color:var(--white)">we</strong>”, “<strong style="color:var(--white)">us</strong>”, and “<strong style="color:var(--white)">our</strong>” refer to <strong style="color:var(--white)">Prasta Apps Studio</strong>, the developer and operator of ScanVault PDF.</p>
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-text">
+          <h3>Contact for privacy requests</h3>
+          <p><strong style="color:var(--white)">Prasta Apps Studio</strong> — email <a class="inline" href="mailto:gogushekar5@gmail.com">gogushekar5@gmail.com</a>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">—</span> Summary</h2>
+      <div class="highlight-box">
+        <ul>
+          <li><strong>ScanVault PDF is a 100% offline PDF scanner and document toolkit.</strong> Scanning, on-device OCR (Google Play Services ML Kit), PDF tools, and Private Vault run locally on your device.</li>
+          <li><strong>Zero cloud uploads</strong> of documents, images, or OCR text. Prasta Apps Studio does not collect or share personal data. There is no account sign-up.</li>
+          <li><strong>Camera and Photo Picker</strong> access are used solely to scan or import documents locally.</li>
+          <li><strong>Biometric Private Vault</strong> uses Android’s system <code>BiometricPrompt</code>. The App never accesses or stores biometric data.</li>
+          <li><strong>Optional one-time In-App Purchases</strong> are processed exclusively by Google Play Billing. Prasta Apps Studio does not collect or store payment or billing details.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">01</span> Information the App processes</h2>
+
+      <h3>1.1 Documents and files processed only on your device</h3>
+      <p>The App does not require an account. Content you scan, import, or edit is processed and stored locally on your Android device:</p>
+      <table class="data-table">
+        <thead><tr><th>Data</th><th>Typical use</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Scanned pages and imported images</strong></td>
+            <td>Creating PDFs and working with documents on the device</td>
+          </tr>
+          <tr>
+            <td><strong>PDF files</strong> you create or open in the App</td>
+            <td>Viewing and local PDF tools</td>
+          </tr>
+          <tr>
+            <td><strong>OCR text</strong> recognised from documents</td>
+            <td>On-device text recognition so you can search or copy text locally</td>
+          </tr>
+          <tr>
+            <td><strong>Private Vault contents</strong></td>
+            <td>Keeping selected documents in a locally protected vault</td>
+          </tr>
+          <tr>
+            <td><strong>Signatures, stamps, and edit metadata</strong></td>
+            <td>E-Sign, stamps, reorder, rotate, and similar local edits</td>
+          </tr>
+          <tr>
+            <td><strong>App settings and purchase entitlement flags</strong></td>
+            <td>Remembering preferences and whether a Play purchase is unlocked on this install</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Prasta Apps Studio does not upload these documents, images, or OCR text to our servers or to a cloud storage service we operate.</p>
+
+      <h3>1.2 Information we do not collect</h3>
+      <p>Prasta Apps Studio does <strong style="color:var(--white)">not</strong> collect, and the App does <strong style="color:var(--white)">not</strong> upload:</p>
+      <ul>
+        <li>Documents, scans, photos, PDFs, or OCR text</li>
+        <li>Name, email address, phone number, or mailing address</li>
+        <li>Account credentials or sign-up information</li>
+        <li>Biometric identifiers (fingerprint, face, or similar)</li>
+        <li>Payment card numbers, bank details, or Google Play billing credentials</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">02</span> How information is used</h2>
+      <p>On-device information is used <strong style="color:var(--white)">only</strong> to provide ScanVault PDF features, including:</p>
+      <ul>
+        <li>Scanning documents with the camera or importing images with the Photo Picker</li>
+        <li>On-device OCR using Google Play Services ML Kit</li>
+        <li>PDF tools: Merge, Split, Compress, Reorder, Rotate, Delete, Images-to-PDF, PDF-to-JPG, E-Sign, and Stamps</li>
+        <li>Private Vault, including optional biometric unlock through Android’s system prompt</li>
+        <li>Honouring optional one-time in-app purchases after Google Play confirms entitlement</li>
+      </ul>
+      <p>We do <strong style="color:var(--white)">not sell</strong> personal information. We do <strong style="color:var(--white)">not share</strong> your documents, images, or OCR text with third parties.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">03</span> Camera and Photo Picker</h2>
+      <p>ScanVault PDF may request access to the <strong style="color:var(--white)">camera</strong> and to the Android <strong style="color:var(--white)">Photo Picker</strong> (or the equivalent system picker on your device).</p>
+      <div class="highlight-box">
+        <p>Camera and Photo Picker access are used <strong>solely to scan or import documents locally</strong>. Captured or selected images stay on your device for scanning, OCR, and PDF tools. They are not uploaded to Prasta Apps Studio.</p>
+      </div>
+      <ul>
+        <li>Camera access is used when you choose to scan a document.</li>
+        <li>Photo Picker access is used when you choose to import existing images.</li>
+        <li>You can deny or later revoke these permissions in Android Settings. Some scan or import features will then be unavailable until access is granted again.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">04</span> On-device OCR (Google Play Services ML Kit)</h2>
+      <p>Text recognition uses <strong style="color:var(--white)">Google Play Services ML Kit</strong> on the device. OCR runs locally on the images or pages you choose. Recognised text is stored or displayed on the device as part of your document workflow.</p>
+      <p>The App does not send document images or OCR text to Prasta Apps Studio. Google Play Services is provided by Google; Google’s handling of Play Services is described in the <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a class="inline" href="https://developers.google.com/ml-kit/guides" target="_blank" rel="noopener">ML Kit documentation</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">05</span> PDF tools and Private Vault</h2>
+      <p>Merge, Split, Compress, Reorder, Rotate, Delete, Images-to-PDF, PDF-to-JPG, E-Sign, and Stamps all run locally. Output files remain on your device unless you choose to share or move them yourself.</p>
+      <p><strong style="color:var(--white)">Private Vault</strong> keeps selected documents in local App storage protected by the vault lock. Vault files are not synced to a Prasta Apps Studio cloud.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">06</span> Biometric Private Vault</h2>
+      <p>Private Vault can use Android’s system <code>BiometricPrompt</code> so you can unlock the vault with a fingerprint, face unlock, or device credential enrolled on the phone.</p>
+      <ul>
+        <li>Authentication is performed by the Android operating system and your device hardware.</li>
+        <li>The App <strong style="color:var(--white)">never accesses, collects, or stores</strong> biometric data.</li>
+        <li>The App receives only a success or failure result from the system prompt.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">07</span> Optional in-app purchases</h2>
+      <p>ScanVault PDF may offer optional <strong style="color:var(--white)">one-time In-App Purchases</strong> through <strong style="color:var(--white)">Google Play Billing</strong>.</p>
+      <ul>
+        <li>Purchases are processed <strong style="color:var(--white)">exclusively by Google Play</strong>.</li>
+        <li>Prasta Apps Studio does <strong style="color:var(--white)">not collect or store</strong> payment card numbers, bank details, or other billing credentials.</li>
+        <li>Google Play may provide the App with purchase confirmation and product identifiers so paid features can be unlocked on the device.</li>
+        <li>Refunds, receipts, and payment methods are managed by Google Play under Google’s terms.</li>
+      </ul>
+      <p>See the <a class="inline" href="https://play.google.com/intl/ALL_en/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a> and <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">08</span> Third-party services</h2>
+      <table class="data-table">
+        <thead><tr><th>Provider</th><th>Purpose</th><th>Further reading</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Google Play Services ML Kit</strong></td>
+            <td>On-device OCR</td>
+            <td><a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td><strong>Google Play / Play Billing</strong></td>
+            <td>App distribution and optional one-time purchases; payment processing by Google</td>
+            <td><a class="inline" href="https://play.google.com/intl/ALL_en/about/play-terms/" target="_blank" rel="noopener">Play Terms</a></td>
+          </tr>
+          <tr>
+            <td><strong>Android system APIs</strong></td>
+            <td>Camera, Photo Picker, storage, and <code>BiometricPrompt</code></td>
+            <td>Platform / manufacturer policies</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>These platform services may process limited technical information under <strong style="color:var(--white)">their own</strong> policies. Prasta Apps Studio does not receive your documents, images, OCR text, or payment details from those flows.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">09</span> Data retention and deletion</h2>
+      <ul>
+        <li><strong style="color:var(--white)">On device:</strong> scans, PDFs, OCR text, vault files, signatures, and settings remain until you delete them in the App, clear app storage, or uninstall the App.</li>
+        <li><strong style="color:var(--white)">Files you export or share:</strong> copies you save outside the App remain where you placed them until you delete those files.</li>
+        <li><strong style="color:var(--white)">Purchases:</strong> Google Play retains purchase records according to Google’s policies. We retain only a local entitlement flag needed to unlock features.</li>
+        <li><strong style="color:var(--white)">With Prasta Apps Studio:</strong> we do not hold a cloud copy of your documents, so there is no document archive for us to delete.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">10</span> Security</h2>
+      <p>Documents stay on your device. Private Vault and optional biometric unlock help limit access on a shared phone. No method of storage is 100% secure; use a device lock screen and keep Android updated. Protect exported PDFs and images the same way you protect other files on the device.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">11</span> Your choices</h2>
+      <p>You can:</p>
+      <ul>
+        <li>Grant or deny <strong style="color:var(--white)">camera</strong> and <strong style="color:var(--white)">Photo Picker</strong> access in Android Settings.</li>
+        <li>Use scanning and PDF tools without creating an account.</li>
+        <li>Keep documents in Private Vault and unlock it with the system biometric prompt, where available.</li>
+        <li>Choose whether to buy optional one-time in-app purchases through Google Play.</li>
+        <li>Delete documents in the App, clear app storage, or uninstall the App.</li>
+        <li>Manage Play purchases in <a class="inline" href="https://play.google.com/store/account" target="_blank" rel="noopener">Google Play</a>.</li>
+        <li>Contact us at <a class="inline" href="mailto:gogushekar5@gmail.com">gogushekar5@gmail.com</a> with privacy questions.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">12</span> Permissions and Play capabilities (Android)</h2>
+      <table class="data-table">
+        <thead><tr><th>Permission / capability</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Camera</td>
+            <td>Scan documents locally. Images are not uploaded to Prasta Apps Studio.</td>
+          </tr>
+          <tr>
+            <td>Photo Picker</td>
+            <td>Import document images you select. Used solely to import documents locally.</td>
+          </tr>
+          <tr>
+            <td>On-device storage</td>
+            <td>Save scans, PDFs, OCR text, vault files, and settings on the device</td>
+          </tr>
+          <tr>
+            <td>Biometric / device credential prompt (<code>BiometricPrompt</code>)</td>
+            <td>Unlock Private Vault using Android’s system prompt. The App never accesses or stores biometric data.</td>
+          </tr>
+          <tr>
+            <td><code>com.android.vending.BILLING</code></td>
+            <td>Optional one-time In-App Purchases processed exclusively by Google Play Billing</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">13</span> Children’s privacy</h2>
+      <p>ScanVault PDF is <strong style="color:var(--white)">not directed to children</strong>. It is not intended for children under 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children.</p>
+      <p>If you believe a child has provided information that should not be retained, contact us at <a class="inline" href="mailto:gogushekar5@gmail.com">gogushekar5@gmail.com</a>. Because the App stores documents locally, a parent or guardian can also delete App data by clearing storage or uninstalling the App. Google Play purchase authentication can help control in-app purchases.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">14</span> Changes to this Policy</h2>
+      <p>We may revise this Privacy Policy when the App’s features or practices change. When we do, we will update the <strong style="color:var(--white)">“Last updated”</strong> date on this page and keep the Google Play listing link aligned with the current Policy.</p>
+      <p>This Policy is hosted at:</p>
+      <ul>
+        <li><a class="inline" href="https://prasta-apps-studio.vercel.app/scanvault-pdf-privacy">https://prasta-apps-studio.vercel.app/scanvault-pdf-privacy</a></li>
+        <li><a class="inline" href="https://gogushekar.github.io/PrastaAppsStudio/scanvault-pdf-privacy">https://gogushekar.github.io/PrastaAppsStudio/scanvault-pdf-privacy</a></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="num">15</span> Contact</h2>
+      <p>If you have questions about this Privacy Policy or ScanVault PDF’s privacy practices, contact:</p>
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-text">
+          <h3>Prasta Apps Studio</h3>
+          <p>Email: <a class="inline" href="mailto:gogushekar5@gmail.com">gogushekar5@gmail.com</a></p>
+        </div>
+      </div>
+      <p class="fine-print" style="margin-top:20px;">This document describes ScanVault PDF as of the Effective date: a 100% offline scanner and document toolkit with on-device OCR, local PDF tools, biometric Private Vault, and optional Google Play Billing purchases. Link this Policy from the Google Play store listing and keep it aligned with the Data safety form.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-left">
+      <strong>Prasta Apps Studio</strong><br/>
+      <span>© 2026 Prasta Apps Studio. All rights reserved.</span>
+    </div>
+    <div class="footer-badge">SCANVAULT PDF</div>
+  </footer>
+
+</main>
+</body>
+</html>
