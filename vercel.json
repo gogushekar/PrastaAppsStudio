@@ -35,6 +35,11 @@
       "source": "/blocknova-privacy",
       "destination": "/blocknova-privacy.html",
       "permanent": false
+    },
+    {
+      "source": "/snapzen-camera-privacy",
+      "destination": "/snapzen-camera-privacy.html",
+      "permanent": false
     }
   ],
   "rewrites": [
