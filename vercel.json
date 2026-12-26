@@ -44,6 +44,7 @@
   ],
   "rewrites": [
     { "source": "/", "destination": "/public/index.html" },
+    { "source": "/index.html", "destination": "/public/index.html" },
     { "source": "/privacy-policy.html", "destination": "/public/privacy-policy.html" }
   ],
   "headers": [
