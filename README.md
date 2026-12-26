@@ -26,7 +26,7 @@ This repo keeps `app-ads.txt` at the **repository root** so `/app-ads.txt` is co
 ## Files
 
 - `public/index.html` — Main website
-- App privacy pages (root copies for GitHub Pages; matching files under `public/` for Vercel): `mynotes-privacy.html`, `word-nova-privacy.html`, `tictac-clash-privacy.html`, `weekly-expense-tracker-privacy.html`, `scanvault-pdf-privacy.html`
+- App privacy pages (root copies for GitHub Pages; matching files under `public/` for Vercel): `mynotes-privacy.html`, `word-nova-privacy.html`, `tictac-clash-privacy.html`, `weekly-expense-tracker-privacy.html`, `scanvault-pdf-privacy.html`, `blocknova-privacy.html`
 - `app-ads.txt` — AdMob / IAB app-ads.txt (repo root; `public/app-ads.txt` is a duplicate for Vercel “public root” deploys)
 - `robots.txt` — Allows AdMob / Google crawlers per [Google’s guidance](https://support.google.com/admob/answer/9776740)
 - `vercel.json` — Vercel rewrites + `app-ads.txt` headers
