@@ -30,6 +30,11 @@
       "source": "/scanvault-pdf-privacy",
       "destination": "/scanvault-pdf-privacy.html",
       "permanent": false
+    },
+    {
+      "source": "/blocknova-privacy",
+      "destination": "/blocknova-privacy.html",
+      "permanent": false
     }
   ],
   "rewrites": [
