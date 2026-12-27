@@ -40,6 +40,11 @@
       "source": "/snapzen-camera-privacy",
       "destination": "/snapzen-camera-privacy.html",
       "permanent": false
+    },
+    {
+      "source": "/pdf-viewer-privacy",
+      "destination": "/pdf-viewer-privacy.html",
+      "permanent": false
     }
   ],
   "rewrites": [
